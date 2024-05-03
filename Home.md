@@ -1,5 +1,14 @@
 Welcome to the Murphysgreatplates wiki!
 * MVP List
+  * home page
+  * menu
+  * availability calendar
+  * sign up / login
+  * make reservation based on availability
+  * reviews/ testimonies
+  * rewards system
+  * about me
+    * connection to socials
 * Schema
 * Sample State
 * Front End Routes
