@@ -10,6 +10,7 @@ Welcome to the Murphysgreatplates wiki!
   * rewards system
   * about me
     * connection to socials
+  *cooking classes
 * Schema
 * Sample State
 * Front End Routes
